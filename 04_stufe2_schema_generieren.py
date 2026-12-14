@@ -12,7 +12,8 @@ from crawl4ai import AsyncWebCrawler, CrawlerRunConfig, JsonCssExtractionStrateg
 from llm_config import PROVIDER, get_llm_config
 
 URL = "https://www.freepublicapis.com/tags/switzerland"
-WAS = "Jede API-Karte: Emoji, Name, Beschreibung, Anzahl Endpoints, API Health, Link"
+WAS = ("Jede API-Karte: Emoji, Name, Beschreibung, Anzahl Endpoints, API Health, Link. "
+       "Der Link ist das href-Attribut der Karte selbst: dafür baseFields mit type attribute.")
 BEISPIEL = {"emoji": "🌊", "title": "Aare.guru API", "description": "Public API for Aare river data",
             "endpoints": "3", "health": "95", "link": "/aareguru-api"}   # so sollen die Felder heissen
 ERGEBNISSE = Path(__file__).parent / "ergebnisse"

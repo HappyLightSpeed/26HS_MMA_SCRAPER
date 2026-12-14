@@ -12,7 +12,8 @@ from pathlib import Path
 from crawl4ai import AsyncWebCrawler, CrawlerRunConfig, JsonCssExtractionStrategy
 
 URL = "https://www.freepublicapis.com/tags/switzerland"
-WAS = "Jede API-Karte: Emoji, Name, Beschreibung, Anzahl Endpoints, API Health, Link"
+WAS = ("Jede API-Karte: Emoji, Name, Beschreibung, Anzahl Endpoints, API Health, Link. "
+       "Der Link ist das href-Attribut der Karte selbst: dafür baseFields mit type attribute.")
 BEISPIEL = {"emoji": "🌊", "title": "Aare.guru API", "description": "Public API for Aare river data",
             "endpoints": "3", "health": "95", "link": "/aareguru-api"}
 PFLICHT = ["title", "health", "link"]   # diese Felder müssen gefüllt sein
